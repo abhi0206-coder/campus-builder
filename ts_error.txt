@@ -1,0 +1,7 @@
+src/app/skills/[id]/roadmap/page.tsx(39,150): error TS2353: Object literal may only specify known properties, and 'skillId' does not exist in type 'EnrichedTask'.
+src/app/skills/[id]/roadmap/page.tsx(40,146): error TS2353: Object literal may only specify known properties, and 'skillId' does not exist in type 'EnrichedTask'.
+src/app/skills/[id]/roadmap/page.tsx(50,154): error TS2353: Object literal may only specify known properties, and 'skillId' does not exist in type 'EnrichedTask'.
+src/app/skills/[id]/roadmap/page.tsx(60,160): error TS2353: Object literal may only specify known properties, and 'skillId' does not exist in type 'EnrichedTask'.
+src/app/skills/[id]/roadmap/page.tsx(123,32): error TS2339: Property 'description' does not exist on type 'RoadmapStage'.
+src/app/skills/[id]/roadmap/page.tsx(126,28): error TS2339: Property 'requiredProjects' does not exist on type 'RoadmapStage'.
+src/app/skills/[id]/roadmap/page.tsx(317,106): error TS2304: Cannot find name 'LinkIcon'.
